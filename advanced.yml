@@ -1,0 +1,21 @@
+Fruits:
+  -   Apple:
+        Color: Red
+        Taste: Sweet
+        Origin: USA
+  -   Banana:
+        Color: Yellow
+        Taste: Sweet
+        Origin: Ecuador
+  -   Orange:
+        Color: Orange
+        Taste: Citrusy
+        Origin: Spain
+  -   Grape:
+        Color: Purple
+        Taste: Sweet
+        Origin: Italy
+  -   Mango:
+        Color: Yellow
+        Taste: Tropical
+        Origin: India

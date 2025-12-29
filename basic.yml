@@ -1,0 +1,35 @@
+# key value pairs
+Fruit: Apple
+Vegetable: Carrot
+Grain: Rice
+Dairy: Milk
+Meat: Chicken
+Beverage: Water
+Snack: Nuts
+
+# Arrays
+Fruits:
+-   Apple
+-   Banana
+-   Orange
+-   Grape
+-   Mango
+Vegetables:
+  - Carrot
+  - Broccoli
+  - Spinach
+  - Kale
+
+  # Dictionaries
+Banana:
+  Color: Yellow
+  Taste: Sweet
+  Origin: Ecuador
+Carrot:
+  Color: Orange
+  Taste: Earthy
+  Origin: USA
+Rice:
+  Type: Basmati
+  Origin: India
+  CookingTime: 15 minutes 
